@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpg-sgcd-captioning"
+version = "1.0.0"
+description = "Geometric Partial Graph & Symbolic Graph-Constrained Decoding (GPG-SGCD) for Spatial-Grounded VLM Image Captioning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

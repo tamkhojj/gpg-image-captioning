@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.env
+.venv/
+venv/
+
+# Datasets & Weights (Users download locally and configure paths)
+data/coco/val2017/*
+!data/coco/val2017/.gitkeep
+data/coco/annotations/*
+!data/coco/annotations/.gitkeep
+data/flickr30k/Images/*
+!data/flickr30k/Images/.gitkeep
+data/flickr30k/captions.txt
+data/flickr30k/results.csv
+weights/*
+!weights/.gitkeep
+third_party/GroundingDINO/
+
+# Outputs
+outputs/tables/*
+!outputs/tables/.gitkeep
+outputs/figures/*
+!outputs/figures/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+.DS_Store

@@ -1,0 +1,42 @@
+geometry:
+  ioa_containment_threshold: 0.70
+  iou_overlap_threshold: 0.05
+  iou_directional_max: 0.25
+  dominant_axis_delta: 0.05
+
+vocabularies:
+  detection_prompt: >-
+    person . dog . cat . animal . car . bicycle . vehicle . chair . table .
+    couch . bench . furniture . bag . cup . bottle . laptop . monitor . book . food .
+
+  topological_relations:
+    - "inside"
+    - "containing"
+    - "overlap"
+    - "disjoint"
+
+  directional_relations:
+    - "left"
+    - "right"
+    - "above"
+    - "below"
+
+  constrained_spatial_words:
+    - "left"
+    - "right"
+    - "above"
+    - "below"
+    - "inside"
+
+  spatial_eval_vocab:
+    - "left"
+    - "right"
+    - "above"
+    - "below"
+    - "inside"
+    - "on"
+    - "under"
+    - "next to"
+    - "near"
+    - "in front of"
+    - "behind"

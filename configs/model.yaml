@@ -1,0 +1,21 @@
+grounding_dino:
+  repo_path: "./third_party/GroundingDINO"
+  config_path: "./third_party/GroundingDINO/groundingdino/config/GroundingDINO_SwinT_OGC.py"
+  checkpoint_path: "./weights/groundingdino_swint_ogc.pth"
+  box_threshold: 0.35
+  text_threshold: 0.30
+  max_nodes: 8
+
+vlm:
+  model_id: "Qwen/Qwen2-VL-2B-Instruct"
+  torch_dtype: "float16"
+  device_map: "auto"
+  trust_remote_code: true
+  prompt_template: "Generate a short, single sentence caption for this image."
+  max_new_tokens: 30
+  do_sample: false
+
+logit_intervention:
+  default_lambda: 1.0
+  penalty_alpha: 5.0
+  boost_alpha: 0.5

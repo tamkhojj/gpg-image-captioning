@@ -1,0 +1,47 @@
+common:
+  num_test_images: 20
+  default_num_beams: 5
+
+exp1_hyperparameter:
+  lambdas: [0.0, 0.5, 1.0, 2.0]
+  num_beams: 5
+
+exp2_decoding:
+  beams_grid:
+    - {name: "Greedy (num_beams=1)", num_beams: 1}
+    - {name: "Beam Search (num_beams=3)", num_beams: 3}
+    - {name: "Beam Search (num_beams=5)", num_beams: 5}
+
+exp3_deep_ablation:
+  num_beams: 5
+  modes:
+    - {phase: "Baseline", name: "Baseline (Qwen2-VL)", mode: "E1", use_gpg: false}
+    - {phase: "E1", name: "E1: Entity Only", mode: "E1", use_gpg: true}
+    - {phase: "E2", name: "E2: Entity + Directional", mode: "E2", use_gpg: true}
+    - {phase: "E3", name: "E3: Entity + Topological", mode: "E3", use_gpg: true}
+    - {phase: "E4", name: "E4: Full GPG (Ours)", mode: "E4", use_gpg: true}
+
+exp4_component_ablation:
+  num_beams: 5
+  configs:
+    - {name: "1. Baseline (No GPG)", use_penalty: false, use_boost: false, use_gpg: false}
+    - {name: "2. Penalty Only", use_penalty: true, use_boost: false, use_gpg: true}
+    - {name: "3. Boost Only", use_penalty: false, use_boost: true, use_gpg: true}
+    - {name: "4. Full GPG (Penalty + Boost)", use_penalty: true, use_boost: true, use_gpg: true}
+
+exp5_spatial_accuracy:
+  num_beams: 5
+
+exp6_and_7_graph_stats:
+  num_scan_images: 100
+
+exp8_gpg_visualization:
+  scan_limit: 400
+  max_show_per_dataset: 3
+  min_objects: 3
+  max_objects: 4
+  box_threshold: 0.40
+  text_threshold: 0.30
+
+exp9_case_studies:
+  cases_per_dataset: 2

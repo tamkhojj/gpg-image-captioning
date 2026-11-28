@@ -1,0 +1,22 @@
+# ==============================================================================
+# Dataset Path Configuration
+# IMPORTANT: Paths below are intentionally left blank ("").
+# Download MS-COCO 2017 and Flickr30k (see data/README.md) and fill in your
+# local paths here, OR set them via environment variables in `.env`.
+# ==============================================================================
+datasets:
+  coco:
+    name: "COCO"
+    enabled: true
+    images_dir: ""
+    captions_path: ""
+    env_images_var: "COCO_IMAGES_DIR"
+    env_captions_var: "COCO_CAPTIONS_JSON"
+
+  flickr30k:
+    name: "Flickr30k"
+    enabled: true
+    images_dir: ""
+    captions_path: ""
+    env_images_var: "FLICKR_IMAGES_DIR"
+    env_captions_var: "FLICKR_CAPTIONS_FILE"

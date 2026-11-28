@@ -1,0 +1,14 @@
+project:
+  name: "GPG-SGCD"
+  seed: 42
+  device: "cuda"
+  output_dir: "./outputs"
+  tables_dir: "./outputs/tables"
+  figures_dir: "./outputs/figures"
+  logs_dir: "./outputs/logs"
+
+includes:
+  datasets: "configs/datasets.yaml"
+  model: "configs/model.yaml"
+  geometry: "configs/gpg_geometry.yaml"
+  experiments: "configs/experiments.yaml"
